@@ -4,13 +4,6 @@
 
 Software engineer with 9+ years of experience building scalable, maintainable applications — from enterprise fintech platforms and real-time systems to full-stack product delivery. Based in Chicago, IL · Open to new opportunities.
 
-## Impact Highlights
-
-- Built features for an enterprise messaging platform serving **15,000+ daily users** and processing **~100,000 messages daily**
-- Helped reduce startup time by **69%** (8s → 2.5s) and initial bundle size by **30%** via Vite migration and code splitting
-- Reduced CPU processing time by **62%** (2.6× speedup) by fixing React rendering, layout, and animation bottlenecks
-- Cut redundant network requests by **40%** through custom caching and request deduplication
-
 ## Featured Live Projects
 
 ### [Hotel Shato](http://hotel-shato.od.ua/)
@@ -19,23 +12,17 @@ Hospitality website with a custom CMS for rooms, pricing, images, content, and e
 
 `JavaScript` `PHP` `CodeIgniter` `MySQL` `Firebase`
 
-[Live Demo](http://hotel-shato.od.ua/)
-
 ### [Aviapromo](http://www.aviapromo.com.ua/)
 
 Airline deals and manual ticket-selection platform for travel clients, with booking workflows and production traffic reaching ~1,000 users daily.
 
 `JavaScript` `PHP` `MySQL` `CMS`
 
-[Live Demo](http://www.aviapromo.com.ua/)
-
 ### [PNR to Text Converter](https://nickparov.github.io/PRN_NEW_PAPA/)
 
 Travel-agent utility that parses airline PNR/PRN codes into human-readable text, with multi-currency (USD/UAH) and bilingual (EN/RU) support.
 
 `JavaScript` `HTML` `CSS`
-
-[Live Demo](https://nickparov.github.io/PRN_NEW_PAPA/)
 
 ## Tech Stack
 
