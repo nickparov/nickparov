@@ -6,23 +6,11 @@ Software engineer with 9+ years of experience building scalable, maintainable ap
 
 ## Featured Live Projects
 
-### [Hotel Shato](http://hotel-shato.od.ua/)
-
-Hospitality website with a custom CMS for rooms, pricing, images, content, and email-based reservation workflows.
-
-`JavaScript` `PHP` `CodeIgniter` `MySQL` `Firebase`
-
-### [Aviapromo](http://www.aviapromo.com.ua/)
-
-Airline deals and manual ticket-selection platform for travel clients, with booking workflows and production traffic reaching ~1,000 users daily.
-
-`JavaScript` `PHP` `MySQL` `CMS`
-
-### [PNR to Text Converter](https://nickparov.github.io/PRN_NEW_PAPA/)
-
-Travel-agent utility that parses airline PNR/PRN codes into human-readable text, with multi-currency (USD/UAH) and bilingual (EN/RU) support.
-
-`JavaScript` `HTML` `CSS`
+| Project | Description | Stack |
+| --- | --- | --- |
+| 🏨 [Hotel Shato](http://hotel-shato.od.ua/) | Hospitality site + custom CMS for rooms, pricing, content, and email booking | JavaScript, PHP, CodeIgniter, MySQL, Firebase |
+| ✈️ [Aviapromo](http://www.aviapromo.com.ua/) | Airline deals and manual ticket-selection platform (~1,000 daily users) | JavaScript, PHP, MySQL, CMS |
+| 📄 [PNR to Text Converter](https://nickparov.github.io/PRN_NEW_PAPA/) | Travel-agent tool that parses PNR/PRN into human-readable text (USD/UAH, EN/RU) | JavaScript, HTML, CSS |
 
 ## Tech Stack
 
@@ -34,12 +22,6 @@ Travel-agent utility that parses airline PNR/PRN codes into human-readable text,
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socketdotio&logoColor=white)
-
-## Experience
-
-- **Software Engineer (Full-Stack)** — Sun West Mortgage Company, Inc. · Jan 2023 – Oct 2026
-- **Software Engineer (Full-Stack)** — University of Illinois at Chicago · May 2019 – Dec 2022
-- **Software Engineer (Full-Stack)** — Independent Client Projects · Jun 2017 – May 2019
 
 ## Connect
 
