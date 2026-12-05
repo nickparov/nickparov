@@ -21,8 +21,6 @@ Hospitality website with a custom CMS for rooms, pricing, images, content, and e
 
 [Live Demo](http://hotel-shato.od.ua/)
 
-![Hotel Shato](./assets/hotel-shato.png)
-
 ### [Aviapromo](http://www.aviapromo.com.ua/)
 
 Airline deals and manual ticket-selection platform for travel clients, with booking workflows and production traffic reaching ~1,000 users daily.
@@ -31,8 +29,6 @@ Airline deals and manual ticket-selection platform for travel clients, with book
 
 [Live Demo](http://www.aviapromo.com.ua/)
 
-![Aviapromo](./assets/aviapromo.png)
-
 ### [PNR to Text Converter](https://nickparov.github.io/PRN_NEW_PAPA/)
 
 Travel-agent utility that parses airline PNR/PRN codes into human-readable text, with multi-currency (USD/UAH) and bilingual (EN/RU) support.
@@ -40,8 +36,6 @@ Travel-agent utility that parses airline PNR/PRN codes into human-readable text,
 `JavaScript` `HTML` `CSS`
 
 [Live Demo](https://nickparov.github.io/PRN_NEW_PAPA/)
-
-![PNR to Text Converter](./assets/pnr-converter.png)
 
 ## Tech Stack
 
