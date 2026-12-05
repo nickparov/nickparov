@@ -8,9 +8,9 @@ Software engineer with 9+ years of experience building scalable, maintainable ap
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| 🏨 [Hotel Shato](http://hotel-shato.od.ua/) | Hospitality site + custom CMS for rooms, pricing, content, and email booking | JavaScript, PHP, CodeIgniter, MySQL, Firebase |
-| ✈️ [Aviapromo](http://www.aviapromo.com.ua/) | Airline deals and manual ticket-selection platform (~1,000 daily users) | JavaScript, PHP, MySQL, CMS |
-| 📄 [PNR to Text Converter](https://nickparov.github.io/PRN_NEW_PAPA/) | Travel-agent tool that parses PNR/PRN into human-readable text (USD/UAH, EN/RU) | JavaScript, HTML, CSS |
+| 🏨 [Hotel Shato](http://hotel-shato.od.ua/) | Hospitality site + custom CMS for rooms, pricing, content, and email booking | JavaScript, PHP, CodeIgniter, Bootstrap, MySQL, CMS |
+| ✈️ [Aviapromo](http://www.aviapromo.com.ua/) | Airline deals and manual ticket-selection platform (~1,000 daily users) | JavaScript, PHP, MySQL, WordPress |
+| 📄 [PNR to Text Converter](https://nickparov.github.io/PRN_NEW_PAPA/) | Travel-agent tool that parses PNR/PRN into human-readable text (USD/UAH, EN/RU) | React, TypeScript, JavaScript, Firebase |
 
 ## Tech Stack
 
